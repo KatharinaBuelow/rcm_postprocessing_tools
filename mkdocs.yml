@@ -1,0 +1,14 @@
+site_name: RCM Postprocessing Tools
+site_description: A collection of postprocessing tools for Regional Climate Model (RCM) output
+site_author: KatharinaBuelow
+
+nav:
+  - Home: index.md
+  - Remapping:
+      - Overview: remapping/index.md
+      - Remap to Observations: remapping/remap_to_observations.md
+      - Remap to ERA5-Land: remapping/remap_to_era5_land.md
+      - Remap to CHIRPS: remapping/remap_to_chirps.md
+
+theme:
+  name: material
