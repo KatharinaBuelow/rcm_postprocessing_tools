@@ -1,2 +1,7 @@
 # rcm_postprocessing_tools
-this will be a collecting of rcm postprocessing tools, like remapping
+This will be a collection of notebooks 
+containing rcm output postprocessing.
+
+For example: 
+
+*  remapping using xesmf and py-cordex
