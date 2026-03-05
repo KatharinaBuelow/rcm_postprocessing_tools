@@ -4,4 +4,5 @@ containing rcm output postprocessing.
 
 For example: 
 
-*  remapping using xesmf and py-cordex
+*  remapping using [xesmf] (https://github.com/pangeo-data/xESMF/tree/master)
+and [py-cordex] (https://github.com/euro-cordex/py-cordex)
